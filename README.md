@@ -1,6 +1,8 @@
 # Finova
 
-Finova is a personal finance manager built with Next.js and Prisma (MongoDB). This README explains local setup, how to seed the database with demo data, and includes demo credentials so reviewers can try the app quickly.
+A personal finance manager for accounts, categories and transactions. Built with Next.js, Prisma and MongoDB.
+
+[Open the live site](https://finova-hazel.vercel.app)
 
 ## Quick start (local)
 
